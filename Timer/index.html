@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Timer</h1>
+
+        <div class="inputs">
+            <input type="number" id="input-hours" placeholder="HH" min="0" max="99"> :
+            <input type="number" id="input-minutes" placeholder="MM" min="0" max="59"> :
+            <input type="number" id="input-seconds" placeholder="SS" min="0" max="59">
+        </div>
+
+        <div class="display">
+            00:00:00
+        </div>
+
+        <div class="buttons">
+            <button id="start">Start</button>
+            <button id="stop">Pause</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
